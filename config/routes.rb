@@ -70,6 +70,7 @@ Rails.application.routes.draw do
     end
 
     resources :journal_entries, only: %i[index create update]
+    resources :verse_notes, only: %i[index create]
 
     get "scan_layouts/:mushaf_key", to: "scan_layouts#index"
     get "scan_layouts/:mushaf_key/statuses", to: "scan_layouts#statuses"

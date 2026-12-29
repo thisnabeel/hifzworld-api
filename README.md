@@ -70,5 +70,7 @@ Public HTML (App Store URLs):
 | POST | `/api/review_sessions/:id/join` | Listener joins |
 | POST | `/api/review_sessions/:id/marks` | Create mark |
 | GET | `/api/users/me/feedback` | Reciter feedback list |
+| GET | `/api/verse_notes` | Your verse notes |
+| POST | `/api/verse_notes` | Create or replace your note on a verse |
 
 WebSocket: `/cable?token=JWT` → `ReviewSessionChannel` with `session_id`.

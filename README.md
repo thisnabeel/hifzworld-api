@@ -70,7 +70,7 @@ Public HTML (App Store URLs):
 | POST | `/api/review_sessions/:id/join` | Listener joins |
 | POST | `/api/review_sessions/:id/marks` | Create mark |
 | GET | `/api/users/me/feedback` | Reciter feedback list |
-| GET | `/api/verse_notes` | Your verse notes |
-| POST | `/api/verse_notes` | Create or replace your note on a verse |
+| GET | `/api/verse_notes?several=1` | Your verse notes (without `several`, one per verse) |
+| POST | `/api/verse_notes` | Create or replace a verse note by `id` (without `id`, the verse's one note) |
 
 WebSocket: `/cable?token=JWT` → `ReviewSessionChannel` with `session_id`.
